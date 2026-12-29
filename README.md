@@ -35,7 +35,7 @@ ShopPilot-AI/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ShopPilot-AI.git
+git clone https://github.com/bhavpreetsingh/ShopPilot-AI.git
 cd ShopPilot-AI
 ```
 
