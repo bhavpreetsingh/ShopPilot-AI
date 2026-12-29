@@ -19,7 +19,7 @@ st.set_page_config(
 # GEMINI CONNECTION
 # -----------------------------------
 
-api_key = os.getenv("GEMINI_API_KEY")
+api_key = st.secrets.get("GEMINI_API_KEY") or os.getenv("GEMINI_API_KEY")
 
 if not api_key:
     st.error("Gemini API key not configured.")
