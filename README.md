@@ -1,5 +1,5 @@
 # ShopPilot AI – AI-Powered E-commerce Customer Support Assistant
-
+Demo Link: https://shoppilot-ai-xnqm4wdj5swdcawprbfpgd.streamlit.app/
 ShopPilot AI is an intelligent customer support chatbot developed for **UrbanCart**, a fictional e-commerce store. It helps customers explore products, check availability, find products within their budget, and get quick answers to inventory-related queries.
 
 ## Key Features
